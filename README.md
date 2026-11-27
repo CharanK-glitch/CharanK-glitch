@@ -1,22 +1,25 @@
 <div align="center">
 
   <!-- Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=gradient&customColorList=14,20,30&text=Charan%20Kasimahanti&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Hardware%20Security%20%C2%B7%20Microarchitecture%20%C2%B7%20Post-Quantum%20Crypto&descAlignY=68&descSize=16" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=14,20,30&text=Charan%20Kasimahanti&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Hardware%20Security%20%C2%B7%20Applied%20Cryptography%20%C2%B7%20Microarchitecture&descAlignY=68&descSize=16" width="100%"/>
 
   <!-- Dynamic Typing Subtitle -->
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=780&lines=Project+Associate+%40+Cystar+Lab%2C+IIT+Madras;Hardware+Security+%C2%B7+Side-Channel+Analysis+%C2%B7+Microarchitecture;Post-Quantum+Cryptography+(NIST+FIPS+203%2F204%2F205);RISC-V+Cores+(RV32I%2FRV64I)+%C2%B7+AWS+F1+FPGA+Validation;Securing+computation+from+silicon+to+software" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=820&lines=Project+Associate+%40+Cystar+Lab%2C+IIT+Madras;Applied+Cryptography+%C2%B7+NIST+PQC+(ML-KEM%2C+ML-DSA%2C+SLH-DSA);Hardware+Security+%C2%B7+Side-Channel+Analysis+%C2%B7+TVLA+T-Test;RISC-V+Cores+(Sapphire+SoC%2C+Ibex+RV32IMC)+%C2%B7+UVM+Verification;RTL-to-GDSII+ASIC+Flow+(SKY130+%2B+OpenLane+%2B+Caravel);Securing+computation+from+silicon+to+software" alt="Typing SVG" />
 
   <br/>
 
   <!-- Social & Contact Badges -->
+  <a href="mailto:ic45573@imail.iitm.ac.in">
+    <img src="https://img.shields.io/badge/Academic_Mail-ic45573%40imail.iitm.ac.in-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="IITM Academic Email"/>
+  </a>
   <a href="mailto:kashmahanticharan@gmail.com">
-    <img src="https://img.shields.io/badge/Email-kashmahanticharan%40gmail.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Personal_Email-kashmahanticharan%40gmail.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Personal Email"/>
   </a>
   <a href="https://github.com/CharanK-glitch">
     <img src="https://img.shields.io/badge/GitHub-CharanK--glitch-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://cse.iitm.ac.in/">
-    <img src="https://img.shields.io/badge/IIT_Madras-Cystar_Lab-B91C1C?style=for-the-badge&logo=google-scholar&logoColor=white" alt="IIT Madras"/>
+    <img src="https://img.shields.io/badge/IIT_Madras-Cystar_Lab-4338CA?style=for-the-badge&logo=google-scholar&logoColor=white" alt="IIT Madras Cystar Lab"/>
   </a>
 
   <br/><br/>
@@ -24,23 +27,48 @@
   <!-- Divider -->
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient&customColorList=14,20,30" width="100%"/>
 
-  <!-- Focus Highlights -->
+  <!-- Domain Highlights -->
+  ![Applied Crypto](https://img.shields.io/badge/Applied%20Crypto-7C3AED?style=for-the-badge)
   ![Hardware Security](https://img.shields.io/badge/Hardware%20Security-0284C7?style=for-the-badge)
   ![Microarchitecture](https://img.shields.io/badge/Microarchitecture-6366F1?style=for-the-badge)
-  ![RISC-V](https://img.shields.io/badge/RISC--V-A855F7?style=for-the-badge)
-  ![Post-Quantum Crypto](https://img.shields.io/badge/Post--Quantum%20Crypto-EC4899?style=for-the-badge)
-  ![FPGA & ASIC](https://img.shields.io/badge/FPGA%20%2F%20ASIC-10B981?style=for-the-badge)
+  ![RISC-V Cores](https://img.shields.io/badge/RISC--V%20Cores-A855F7?style=for-the-badge)
+  ![RTL-to-GDSII](https://img.shields.io/badge/RTL--to--GDSII-EC4899?style=for-the-badge)
+  ![Side-Channel Analysis](https://img.shields.io/badge/Side--Channel%20Analysis-10B981?style=for-the-badge)
 
 </div>
 
 <br/>
 
-## 🔬 Profile Summary
+## 📊 Live Activity, Commit Analytics & Figures
 
 <div align="center">
+  <!-- GitHub Contribution Heatmap -->
+  <img src="https://ghchart.rshah.org/38BDF8/CharanK-glitch" alt="Charan's Contribution Calendar" width="94%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <!-- Profile Summary Cards -->
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CharanK-glitch&theme=tokyonight" width="32%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CharanK-glitch&theme=tokyonight" width="32%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=CharanK-glitch&theme=tokyonight&utcOffset=5.5" width="32%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <!-- GitHub Overall Stats & Top Languages -->
+  <img src="https://github-readme-stats.vercel.app/api?username=CharanK-glitch&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&include_all_commits=true&count_private=true" width="48%" alt="GitHub Overall Stats" />
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CharanK-glitch&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" width="46%" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <!-- Contribution Streak Tracker -->
+  <img src="https://streak-stats.demolab.com?user=CharanK-glitch&theme=tokyonight&hide_border=true&background=00000000&ring=38BDF8&fire=EC4899&currStreakLabel=38BDF8" width="68%" alt="GitHub Streak" />
 </div>
 
 <br/>
@@ -52,12 +80,12 @@
 <div align="center">
 
   <!-- Horizontal Skill Proficiency Bar Chart -->
-  <img src="https://quickchart.io/chart?bkg=%230f172a&width=640&height=280&devicePixelRatio=2&c=%7Btype%3A%27horizontalBar%27%2Cdata%3A%7Blabels%3A%5B%27Verilog%20%2F%20SystemVerilog%20%2F%20Chisel%27%2C%27C%20%2F%20C%2B%2B%20%28High%20Perf%20%2F%20Systems%29%27%2C%27Python%20%2F%20AST%20%2F%20CBOM%20Tooling%27%2C%27RISC-V%20%26%20Microarchitecture%27%2C%27Post-Quantum%20Cryptography%27%2C%27FPGA%20Prototyping%20%28AWS%20F1%29%27%2C%27Hardware%20Security%20%2F%20SCA%27%5D%2Cdatasets%3A%5B%7Bdata%3A%5B92%2C90%2C85%2C88%2C86%2C80%2C94%5D%2CbackgroundColor%3A%5B%27%2338BDF8%27%2C%27%230284C7%27%2C%27%236366F1%27%2C%27%238B5CF6%27%2C%27%23A855F7%27%2C%27%23EC4899%27%2C%27%2310B981%27%5D%2CbarThickness%3A16%7D%5D%7D%2Coptions%3A%7Blegend%3A%7Bdisplay%3Afalse%7D%2Cscales%3A%7BxAxes%3A%5B%7Bticks%3A%7Bmax%3A100%2CfontColor%3A%27%23c9c9e8%27%7D%2CgridLines%3A%7Bcolor%3A%27%232a2740%27%7D%7D%5D%2CyAxes%3A%5B%7Bticks%3A%7BfontColor%3A%27%23c9c9e8%27%2CfontSize%3A11%7D%2CgridLines%3A%7Bdisplay%3Afalse%7D%7D%5D%7D%7D%7D" alt="Skill Bar Chart" width="88%" />
+  <img src="https://quickchart.io/chart?bkg=%230b0f19&width=680&height=290&devicePixelRatio=2&c=%7Btype%3A%27horizontalBar%27%2Cdata%3A%7Blabels%3A%5B%27Applied%20Crypto%20%28AES-LR4%2C%20PQC%2C%20TVLA%29%27%2C%27RISC-V%20Cores%20%28RV32IMC%2C%20Shakti%2C%20Ibex%29%27%2C%27SystemVerilog%20%2F%20Verilog%20%2F%20Chisel%20HDL%27%2C%27C%20%2F%20C%2B%2B%20%28Simulators%2C%20Kernels%2C%20EDA%29%27%2C%27Python%20%28AST%20Scanners%2C%20DL-SCA%2C%20CBOM%29%27%2C%27RTL-to-GDSII%20%28OpenLane%2C%20SKY130%20Signoff%29%27%2C%27Hardware%20Security%20%26%20Leakage%20Prevention%27%5D%2Cdatasets%3A%5B%7Bdata%3A%5B95%2C92%2C94%2C90%2C88%2C85%2C96%5D%2CbackgroundColor%3A%5B%27%2338BDF8%27%2C%27%23818CF8%27%2C%27%23A78BFA%27%2C%27%23C084FC%27%2C%27%23F472B6%27%2C%27%2334D399%27%2C%27%2322D3EE%27%5D%2CbarThickness%3A16%7D%5D%7D%2Coptions%3A%7Blegend%3A%7Bdisplay%3Afalse%7D%2Cscales%3A%7BxAxes%3A%5B%7Bticks%3A%7Bmax%3A100%2CfontColor%3A%27%23cbd5e1%27%7D%2CgridLines%3A%7Bcolor%3A%27%231e293b%27%7D%7D%5D%2CyAxes%3A%5B%7Bticks%3A%7BfontColor%3A%27%23cbd5e1%27%2CfontSize%3A11%7D%2CgridLines%3A%7Bdisplay%3Afalse%7D%7D%5D%7D%7D%7D" alt="Skill Bar Chart" width="90%" />
 
   <br/><br/>
 
   <!-- Research Domain Radar Chart -->
-  <img src="https://quickchart.io/chart?bkg=%230f172a&width=450&height=380&devicePixelRatio=2&c=%7Btype%3A%27radar%27%2Cdata%3A%7Blabels%3A%5B%27Hardware%20Sec%27%2C%27Microarchitecture%27%2C%27PQC%20Crypto%27%2C%27EDA%20%26%20Synthesis%27%2C%27Systems%20%28C%2FC%2B%2B%29%27%2C%27FPGA%20%2F%20AXI4%27%5D%2Cdatasets%3A%5B%7Blabel%3A%27Proficiency%27%2Cdata%3A%5B95%2C90%2C88%2C82%2C92%2C85%5D%2CbackgroundColor%3A%27rgba%2856%2C%20189%2C%20248%2C%200.3%29%27%2CborderColor%3A%27%2338BDF8%27%2CpointBackgroundColor%3A%27%23A855F7%27%2CpointBorderColor%3A%27%23A855F7%27%7D%5D%7D%2Coptions%3A%7Blegend%3A%7Bdisplay%3Afalse%7D%2Cscale%3A%7Bticks%3A%7Bdisplay%3Afalse%2CsuggestedMax%3A100%7D%2CgridLines%3A%7Bcolor%3A%27%23334155%27%7D%2CangleLines%3A%7Bcolor%3A%27%23334155%27%7D%2CpointLabels%3A%7BfontColor%3A%27%23e2e8f0%27%2CfontSize%3A12%7D%7D%7D%7D" alt="Research Radar Chart" width="52%" />
+  <img src="https://quickchart.io/chart?bkg=%230b0f19&width=460&height=390&devicePixelRatio=2&c=%7Btype%3A%27radar%27%2Cdata%3A%7Blabels%3A%5B%27Applied%20Crypto%27%2C%27Hardware%20Security%27%2C%27Microarchitecture%27%2C%27ASIC%20Signoff%27%2C%27Systems%20%28C%2FC%2B%2B%29%27%2C%27FPGA%20Prototyping%27%5D%2Cdatasets%3A%5B%7Blabel%3A%27Engineering%20%26%20Research%20Caliber%27%2Cdata%3A%5B96%2C95%2C92%2C86%2C90%2C88%5D%2CbackgroundColor%3A%27rgba%2856%2C%20189%2C%20248%2C%200.25%29%27%2CborderColor%3A%27%2338BDF8%27%2CpointBackgroundColor%3A%27%23EC4899%27%2CpointBorderColor%3A%27%23F472B6%27%7D%5D%7D%2Coptions%3A%7Blegend%3A%7Bdisplay%3Afalse%7D%2Cscale%3A%7Bticks%3A%7Bdisplay%3Afalse%2CsuggestedMax%3A100%7D%2CgridLines%3A%7Bcolor%3A%27%231e293b%27%7D%2CangleLines%3A%7Bcolor%3A%27%23334155%27%7D%2CpointLabels%3A%7BfontColor%3A%27%23f1f5f9%27%2CfontSize%3A12%2CfontStyle%3A%27bold%27%7D%7D%7D%7D" alt="Research Radar Chart" width="55%" />
 
 </div>
 
@@ -65,7 +93,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=14,20,30" width="100%"/>
 
-## 🛠️ Tech Stack & Engineering Arsenal
+## 🛠️ Complete Technical Arsenal (Repository-Mined)
 
 <table align="center" width="100%">
   <tr>
@@ -73,32 +101,47 @@
     <td><img src="https://skillicons.dev/icons?i=cpp,c,python,bash,scala&theme=dark" /></td>
   </tr>
   <tr>
-    <td align="center" width="22%"><b>Hardware & HDL</b></td>
+    <td align="center" width="22%"><b>🔐 Applied Cryptography</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Verilog-SystemVerilog-0284C7?style=for-the-badge&logo=microchip&logoColor=white" />
-      <img src="https://img.shields.io/badge/Chisel-HDL-F97316?style=for-the-badge&logo=scala&logoColor=white" />
-      <img src="https://img.shields.io/badge/RISC--V-RV32I%20%2F%20RV64I-61DAFB?style=for-the-badge&logo=cpu&logoColor=black" />
+      <img src="https://img.shields.io/badge/AES--128-LR4%20Rekeying%20(TCHES%202024)-7C3AED?style=for-the-badge&logo=shield&logoColor=white" />
+      <img src="https://img.shields.io/badge/NIST%20PQC-ML--KEM%20%7C%20ML--DSA%20%7C%20SLH--DSA-4338CA?style=for-the-badge&logo=lock&logoColor=white" />
+      <img src="https://img.shields.io/badge/TVLA-Welch's%20T--Test%20Validation-059669?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/DL--SCA-Deep%20Learning%20Side--Channel%20Attacks-DC2626?style=for-the-badge" />
     </td>
   </tr>
   <tr>
-    <td align="center" width="22%"><b>FPGA & EDA Tools</b></td>
+    <td align="center" width="22%"><b>💻 Microarchitecture</b></td>
     <td>
-      <img src="https://img.shields.io/badge/AWS-F1%20FPGA-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-      <img src="https://img.shields.io/badge/RTL--to--GDSII-Synthesis%20%26%20STA-8B5CF6?style=for-the-badge&logo=circuitverse&logoColor=white" />
-      <img src="https://img.shields.io/badge/AXI4-Bus%20Integration-059669?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/RISC--V-RV32IMC%20%2F%20RV64I-61DAFB?style=for-the-badge&logo=cpu&logoColor=black" />
+      <img src="https://img.shields.io/badge/ARM-ARMv6--M%20Softcore-0091BD?style=for-the-badge&logo=arm&logoColor=white" />
+      <img src="https://img.shields.io/badge/UVM-SystemVerilog%20Verification-8B5CF6?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Interconnect-AXI4%20%2F%20AXI4--Lite-0284C7?style=for-the-badge" />
     </td>
   </tr>
   <tr>
-    <td align="center" width="22%"><b>Cryptography & Sec</b></td>
+    <td align="center" width="22%"><b>⚡ VLSI & ASIC Signoff</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Post--Quantum-NIST%20FIPS%20203%2F204%2F205-7C3AED?style=for-the-badge&logo=shield&logoColor=white" />
-      <img src="https://img.shields.io/badge/Side--Channel-DPA%20%26%20Fault%20Injection-DC2626?style=for-the-badge" />
-      <img src="https://img.shields.io/badge/Transient%20Exec-Leakage%20Prevention-4F46E5?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/RTL--to--GDSII-OpenLane%20%2B%20SKY130-F97316?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Harness-Efabless%20Caravel-0EA5E9?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Timing%20Signoff-STA%20%7C%20SPEF%20%7C%20SDF-10B981?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Physical%20Verification-DRC%20%26%20LVS%20Clean-EC4899?style=for-the-badge" />
     </td>
   </tr>
   <tr>
-    <td align="center" width="22%"><b>Environment & Infra</b></td>
-    <td><img src="https://skillicons.dev/icons?i=linux,aws,docker,git,github,vscode&theme=dark" /></td>
+    <td align="center" width="22%"><b>🔬 Emulation & Simulators</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/DRAM%20Sim-Ramulator%202.0-6366F1?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Microarch%20Sim-ChampSim%20%7C%20Pipesim-0284C7?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/FPGA-Xilinx%20Artix--7%20(Nexys%204)%20%7C%20AWS%20F1-FF9900?style=for-the-badge&logo=xilinx&logoColor=white" />
+      <img src="https://img.shields.io/badge/RTOS-FreeRTOS%20Kernel-22C55E?style=for-the-badge" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="22%"><b>🛠️ Environments & AI</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=linux,aws,docker,git,github,vscode&theme=dark" />
+      <img src="https://img.shields.io/badge/AI%20for%20EDA-LLM4ChipDesign-A855F7?style=for-the-badge&logo=openai&logoColor=white" />
+    </td>
   </tr>
 </table>
 
@@ -106,45 +149,73 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=14,20,30" width="100%"/>
 
-## 🧠 Featured Research & Core Systems
+## 🔬 Research Projects & Core Systems Ecosystem
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💻 Sapphire SoC & RV32I Processor Core</h3>
-      <p>Custom RISC-V pipelined architecture with specialized hardware accelerators and co-processor interfaces.</p>
+      <h3>🔐 Applied Cryptography & Rekeying</h3>
+      <p><b>IBEX-LR4-Rekeying:</b> Leakage-resilient hierarchical rekeying scheme for embedded softcores.</p>
       <ul>
-        <li><b>Architecture:</b> Custom RV32I / RV64I multi-stage pipeline with branch prediction.</li>
-        <li><b>Interconnect:</b> AXI4 memory controller and memory-mapped peripheral fabric.</li>
-        <li><b>Validation:</b> Full functional synthesis and hardware-in-the-loop verification on <b>AWS F1 FPGAs</b>.</li>
+        <li><b>Algorithm:</b> AES-128 with LR4 2-level rekeying tree (TCHES 2024 standard).</li>
+        <li><b>Target:</b> lowRISC Ibex RV32IMC core synthesized for Nexys 4 DDR (XC7A100T).</li>
+        <li><b>Security Proof:</b> Welch's t-test (TVLA) validation across 100k+ traces with UART streaming.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Stack-SystemVerilog%20%7C%20Chisel-0284C7?style=flat-square" />
-        <img src="https://img.shields.io/badge/Target-AWS%20F1%20FPGA-FF9900?style=flat-square" />
+        <img src="https://img.shields.io/badge/Standard-TCHES%202024%20LR4-7C3AED?style=flat-square" />
+        <img src="https://img.shields.io/badge/Hardware-Xilinx%20XC7A100T-FF9900?style=flat-square" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🛡️ PQC-Migration / Cryptographic Audit</h3>
-      <p>Automated quantum-vulnerability scanning and migration framework for database infrastructure.</p>
+      <h3>🛡️ Post-Quantum Migration & CBOM</h3>
+      <p><b>PQC-Migration / pgcrypto Audit:</b> Automated quantum vulnerability scanning for enterprise databases.</p>
       <ul>
-        <li><b>PQC Compliance:</b> Implementing <b>NIST FIPS 203, 204, & 205</b> post-quantum standards (ML-KEM, ML-DSA).</li>
-        <li><b>Static Analysis:</b> AST-driven audit engine for legacy <code>pgcrypto</code> database layers.</li>
-        <li><b>BOM Generation:</b> Automated Cryptographic Bill of Materials (CBOM) generation.</li>
+        <li><b>Compliance:</b> NIST FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), FIPS 205 (SLH-DSA).</li>
+        <li><b>Static Analysis:</b> AST-driven audit engine inspecting database queries and legacy encryption keys.</li>
+        <li><b>Inventory:</b> Cryptographic Bill of Materials (CBOM) generation for quantum risk compliance.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Standard-NIST%20FIPS%20PQC-7C3AED?style=flat-square" />
-        <img src="https://img.shields.io/badge/Engine-Python%20AST%20%7C%20CBOM-10B981?style=flat-square" />
+        <img src="https://img.shields.io/badge/Standard-NIST%20FIPS%20PQC-4338CA?style=flat-square" />
+        <img src="https://img.shields.io/badge/Engine-Python%20AST%20%7C%20CBOM-059669?style=flat-square" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ PoMMES Framework</h3>
-      <p>Microarchitectural leakage prevention and masked software countermeasures against physical attacks.</p>
+      <h3>💻 Sapphire SoC & RV32I Processor Core</h3>
+      <p><b>RV32I / Sapphire SoC:</b> Custom FPGA-optimized RISC-V softcore with Shakti-inspired architecture.</p>
       <ul>
-        <li><b>Side-Channel Defense:</b> Differential power analysis (DPA) and electromagnetic analysis (EMA) masking.</li>
-        <li><b>Transient Execution:</b> Algorithmic isolation primitives preventing speculative execution leaks.</li>
-        <li><b>Evaluation:</b> Statistical T-test leakage detection (TVLA) on hardware implementations.</li>
+        <li><b>Pipeline:</b> Multi-stage pipelined RV32I core with branch prediction and hardware acceleration.</li>
+        <li><b>Verification:</b> Industrial UVM testbench suite with randomized constrained stimulus.</li>
+        <li><b>Ecosystem:</b> Integrated AXI4-Lite bus, UART, timer peripherals, and FreeRTOS porting.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Stack-SystemVerilog%20%7C%20UVM-0284C7?style=flat-square" />
+        <img src="https://img.shields.io/badge/OS-FreeRTOS%20Kernel-10B981?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ Silicon Tapeout & RTL-to-GDSII</h3>
+      <p><b>Booths-multiplier-openlane:</b> Full ASIC physical implementation and signoff flow.</p>
+      <ul>
+        <li><b>Technology:</b> SKY130 130nm CMOS node with Efabless Caravel SoC integration.</li>
+        <li><b>Physical Flow:</b> Automated floorplanning, placement, clock tree synthesis (CTS), and routing.</li>
+        <li><b>Signoff:</b> Full timing closure (STA), SPEF parasitic extraction, SDF back-annotation, DRC & LVS clean.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/PDK-SKY130nm-F97316?style=flat-square" />
+        <img src="https://img.shields.io/badge/EDA-OpenLane%20%7C%20Caravel-EC4899?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 Microarchitectural Leakage Prevention</h3>
+      <p><b>PoMMES Framework:</b> Prevention of microarchitectural side-channel leaks in masked software.</p>
+      <ul>
+        <li><b>Countermeasures:</b> First-order and higher-order cryptographic masking primitives.</li>
+        <li><b>Transient Mitigation:</b> Algorithmic isolation preventing speculative execution state leakage.</li>
+        <li><b>Trace Evaluation:</b> Differential Power Analysis (DPA) and TVLA t-test verification.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Focus-Side--Channel%20Defense-DC2626?style=flat-square" />
@@ -152,15 +223,15 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🤝 Open Source & High-Performance EDA</h3>
-      <p>Active core contributions to open-source electronic design automation and acceleration kernels.</p>
+      <h3>🤝 High-Performance EDA & Systems</h3>
+      <p><b>addhyay Ecosystem & GPU Acceleration:</b> High-throughput analysis and kernel optimization.</p>
       <ul>
         <li><b>addhyay/stamp:</b> Static timing analysis (STA) engine and performance modeling in modern C++.</li>
-        <li><b>addhyay/dedbrick:</b> Hardware security verification and silicon debugging test harness.</li>
-        <li><b>addhyay/sgemv-cuda:</b> High-throughput matrix-vector multiplication CUDA GPU kernel optimization.</li>
+        <li><b>addhyay/dedbrick:</b> Silicon debug test harness and verification tools.</li>
+        <li><b>addhyay/sgemv-cuda:</b> High-performance matrix-vector multiplication CUDA GPU kernels.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/EDA-C%2B%2B%20%7C%20CUDA%20%7C%20Verilog-06B6D4?style=flat-square" />
+        <img src="https://img.shields.io/badge/Stack-CUDA%20%7C%20C%2B%2B%20%7C%20Verilog-06B6D4?style=flat-square" />
       </p>
     </td>
   </tr>
@@ -170,34 +241,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=14,20,30" width="100%"/>
 
-## 📊 Contribution Calendar & Live Activity
-
-<div align="center">
-  <!-- GitHub Activity Heatmap -->
-  <img src="https://ghchart.rshah.org/38BDF8/CharanK-glitch" alt="Charan's Contribution Calendar" width="92%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <!-- Streak Tracker -->
-  <img src="https://streak-stats.demolab.com?user=CharanK-glitch&theme=tokyonight&hide_border=true&background=00000000&ring=38BDF8&fire=EC4899&currStreakLabel=38BDF8" width="65%" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <!-- GitHub Stats & Top Languages Cards -->
-  <img src="https://github-readme-stats.vercel.app/api?username=CharanK-glitch&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" width="46%" alt="GitHub Stats" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CharanK-glitch&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" width="46%" alt="Top Languages" />
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=14,20,30" width="100%"/>
-
-## 💬 Research Quote
+## 💬 Research Philosophy
 
 <div align="center">
   <blockquote>
