@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 874 86" width="874" height="86" role="img" aria-label="Ping @CharanK-glitch">
+  <rect x="0" y="0" width="874" height="86" fill="#090B0F"/>
+  <rect x="1" y="1" width="872" height="84" fill="none" stroke="#ECEEE9" stroke-width="1.5"/>
+  <rect x="1" y="1" width="8" height="84" fill="#72A4E0"/>
+
+  <text x="28" y="34" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="13.5" font-weight="700" fill="#F2F3EE">$ ping @CharanK-glitch --subject="crypto / risc-v / collab"</text>
+  <text x="28" y="60" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="11.5" letter-spacing="1.2" fill="#8C97A8">&gt; CONNECTION READY // CYSTAR LAB, IIT MADRAS</text>
+
+  <rect x="782" y="22" width="4" height="42" fill="#ECEEE9" opacity="0.8"/><rect x="792" y="22" width="2" height="42" fill="#ECEEE9" opacity="0.8"/><rect x="803" y="22" width="2" height="42" fill="#ECEEE9" opacity="0.8"/><rect x="812" y="22" width="6" height="42" fill="#ECEEE9" opacity="0.8"/><rect x="824" y="22" width="3" height="42" fill="#ECEEE9" opacity="0.8"/><rect x="833" y="22" width="5" height="42" fill="#ECEEE9" opacity="0.8"/><rect x="844" y="22" width="4" height="42" fill="#ECEEE9" opacity="0.8"/>
+</svg>

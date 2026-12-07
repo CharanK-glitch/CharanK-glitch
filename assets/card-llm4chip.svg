@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 874 92" width="874" height="92" role="img" aria-label="LLM4ChipDesign">
+  <rect x="0" y="0" width="874" height="92" fill="#090B0F"/>
+  <rect x="1" y="1" width="872" height="90" fill="none" stroke="#343B48" stroke-width="1.5" stroke-dasharray="10 6"/>
+  <path d="M 1 16 L 1 1 L 16 1 M 858 1 L 873 1 L 873 16 M 1 76 L 1 91 L 16 91 M 858 91 L 873 91 L 873 76" fill="none" stroke="#ECEEE9" stroke-width="2.2"/>
+
+  <rect x="16" y="12" width="842" height="22" fill="#151923"/>
+  <circle cx="28" cy="23" r="2.6" fill="#ECEEE9"/>
+  <circle cx="38" cy="23" r="2.6" fill="#72A4E0"/>
+  <circle cx="48" cy="23" r="2.6" fill="#4B5565"/>
+  <text x="64" y="27" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10" letter-spacing="1.6" fill="#9AA5B5">SPECIMEN #05 // AI FOR EDA</text>
+  <text x="846" y="27" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" letter-spacing="1.2" fill="#72A4E0">LINK // ACTIVE ↗</text>
+
+  <text x="18" y="66" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.4" fill="#F2F3EE">LLM4CHIPDESIGN</text>
+  <text x="242" y="64" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#B8C0CC">LLM-aided hardware design, RTL generation &amp; automated verification.</text>
+
+  <rect x="788" y="44" width="3" height="28" fill="#ECEEE9" opacity="0.75"/><rect x="797" y="44" width="6" height="28" fill="#ECEEE9" opacity="0.75"/><rect x="809" y="44" width="2" height="28" fill="#ECEEE9" opacity="0.75"/><rect x="819" y="44" width="5" height="28" fill="#ECEEE9" opacity="0.75"/><rect x="830" y="44" width="3" height="28" fill="#ECEEE9" opacity="0.75"/><rect x="841" y="44" width="2" height="28" fill="#ECEEE9" opacity="0.75"/><rect x="852" y="44" width="2" height="28" fill="#ECEEE9" opacity="0.75"/>
+</svg>
